@@ -9,7 +9,8 @@ var flying := false
 func _ready() -> void:
 	impact = preload("res://addons/sheep_impact/sheep_impact.tscn").instantiate()
 	impact.strength = 0.8
-	impact.shake_enabled = false
+	impact.shake_enabled = true
+	impact.camera = $Camera2D
 	add_child(impact)
 	fire()
 

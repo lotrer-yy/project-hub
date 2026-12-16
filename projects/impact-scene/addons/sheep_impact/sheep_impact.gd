@@ -63,6 +63,7 @@ func hit(visual: Node2D, world_point: Vector2, direction: Vector2 = Vector2.RIGH
         burst.set_script(Burst)
         add_child(burst)
         burst.set_as_top_level(true)
+        burst.scale = Vector2(1.8, 1.8)
         burst.global_position = world_point
         _bursts.append(burst)
     knockback_requested.emit(visual,dir,290.0*strength)

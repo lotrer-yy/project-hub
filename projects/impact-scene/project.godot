@@ -1,0 +1,13 @@
+config_version=5
+[application]
+config/name="子弹命中演示"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+[rendering]
+renderer/rendering_method="gl_compatibility"
